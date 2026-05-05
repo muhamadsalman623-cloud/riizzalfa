@@ -1,4 +1,4 @@
-# Hi, I'm Salman 👋
+# Hi, I'm Salman 
 > Building something from nothing.
 
 ## About Me
@@ -10,7 +10,7 @@ I enjoy writing, thinking, and creating things from scratch.
 -  Writing and sharing ideas
 -  Building my future with consistency
 
-## 🛠 Skills (On Progress)
+## Skills (On Progress)
 - HTML
 - CSS
 - JavaScript (coming soon)
